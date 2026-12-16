@@ -54,6 +54,11 @@ set wildmenu
 filetype plugin indent on
 syntax enable
 
+highlight DiffAdd ctermbg=DarkGreen ctermfg=White
+highlight DiffChange ctermbg=DarkMagenta ctermfg=White
+highlight DiffDelete ctermbg=Red ctermfg=Black
+highlight DiffText ctermbg=White ctermfg=Black
+
 " hlsearch無効化
 noremap <silent><Esc><Esc> :<C-u>nohlsearch<CR>
 
